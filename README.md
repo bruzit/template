@@ -7,11 +7,13 @@
 
 <!-- Badges: license, last commit, then one GitHub workflow badge per required workflow in pipeline order: linting, formatting, verification, unit tests, integration tests, end-to-end tests, release, deployment. -->
 
-State the project's purpose in one sentence or one short paragraph.
+State the project's purpose in one sentence or one short paragraph, then the maturity line: major version and support.
 
 **This repository:**
 
 Repository template for BruzIT projects: MegaLinter and semantic-release callers, Renovate and release configuration, license, security policy and README skeleton.
+
+Maturity: `v0`, best-effort support.
 
 ## Features
 
