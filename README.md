@@ -15,6 +15,8 @@ Repository template for BruzIT projects: MegaLinter and semantic-release callers
 
 Maturity: `v0`, best-effort support.
 
+<!-- Optional: a README over 200 lines adds a `## Contents` section here with a generated table of contents: https://github.com/bruzit/github-actions-and-workflows#add-table-of-contents -->
+
 ## Features
 
 <!-- Optional: delete when empty. -->
