@@ -28,7 +28,7 @@ List the features or key capabilities; add subsections as needed.
 - A README outline with required and optional sections.
 - MegaLinter, one tool that runs many linters, checks every pull request and, weekly, the whole repository: [`.mega-linter.yaml`](.mega-linter.yaml). Linter configurations: markdownlint [`.markdownlint.yaml`](.markdownlint.yaml), zizmor (GitHub Actions security linter) [`zizmor.yaml`](zizmor.yaml).
 - semantic-release reads the Conventional Commits and sets the version, changelog and GitHub release: [`.releaserc.yaml`](.releaserc.yaml).
-- Renovate opens dependency update pull requests: [`renovate.json`](renovate.json) extends the [organization preset](https://github.com/bruzit/.github/blob/main/renovate-config.json).
+- Renovate opens dependency update pull requests: [`renovate.json`](renovate.json) extends the [BruzIT organization Renovate preset on GitHub](https://github.com/bruzit/.github/blob/main/renovate-config.json).
 - gitleaks scans staged changes for secrets before each commit: [`.pre-commit-config.yaml`](.pre-commit-config.yaml).
 
 ## Requirements
@@ -50,7 +50,7 @@ Give every install and setup step, in order.
 
 1. Create the repository from this template: by hand (**Use this template**) or as code with [BruzIT GitHub Organization as Code](https://github.com/bruzit/github-organization-as-code), which can also manage its settings, rulesets, environments and secrets.
 2. Set up the GitHub Apps and environments; BruzIT GitHub Organization as Code provisions them:
-   - `release`: semantic-release. On its first run it tags the initial commit `v0.0.0`, so the first release is `0.x`, not `1.0.0` ([BruzIT GitHub Actions and Workflows: Use Semantic Release Action](https://github.com/bruzit/github-actions-and-workflows#use-semantic-release-action)).
+   - `release`: semantic-release; needs the `GH_SEM_REL_APP_CLIENT_ID` variable and the `GH_SEM_REL_APP_PEM_FILE` secret. On its first run it tags the initial commit `v0.0.0`, so the first release is `0.x`, not `1.0.0` ([BruzIT GitHub Actions and Workflows: Use Semantic Release Action](https://github.com/bruzit/github-actions-and-workflows#use-semantic-release-action)).
    - `autofix`: MegaLinter fixes; needs the `GH_AUTOFIX_APP_CLIENT_ID` variable and the `GH_AUTOFIX_APP_PEM_FILE` secret ([BruzIT GitHub Actions and Workflows: Use MegaLinter Workflow](https://github.com/bruzit/github-actions-and-workflows#use-megalinter-workflow)). Without it, MegaLinter only reports.
 3. Make it yours:
    - In every section, replace the general line and the **This repository:** block with your project's content.
@@ -93,7 +93,7 @@ Describe the local development environment and project layout.
 
 **This repository:**
 
-Install the pre-commit hooks once per clone: `pre-commit install` ([pre-commit](https://pre-commit.com)).
+Install the pre-commit hooks once per clone: `pre-commit install` ([pre-commit documentation](https://pre-commit.com)).
 
 Run MegaLinter locally: [BruzIT GitHub Actions and Workflows: Linting](https://github.com/bruzit/github-actions-and-workflows#linting).
 
